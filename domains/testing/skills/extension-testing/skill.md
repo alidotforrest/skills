@@ -7,6 +7,7 @@ description: >
   the user mentions FixtureBuilderV2, page objects, E2E flake, POM anti-patterns,
   MMQA testing-skills tickets, or asks which Extension testing skill to install.
 maturity: stable
+base: true
 ---
 
 # Extension testing
